@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en" data-theme="light-terminal" class="scroll-pt-20">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>David Román López · Web Developer, Backend &amp; DevOps</title>
+    <meta
+      name="description"
+      content="Portfolio of David Román López, web developer focused on backend and DevOps: projects, tech stack and contact."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://davidrlopez.github.io/" />
+    <meta property="og:title" content="David Román López · Web developer" />
+    <meta
+      property="og:description"
+      content="Backend and DevOps: projects, tech stack and contact."
+    />
+    <meta property="og:image" content="https://davidrlopez.github.io/img/og.png" />
+    <meta
+      property="og:image:alt"
+      content="David Román López, web developer, backend and DevOps"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="img/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/icon.png" />
+    <script>
+      document.documentElement.lang =
+        localStorage.getItem("lang") ??
+        (navigator.languages.find((l) => /^(en|es)\b/.test(l)) ?? "en").slice(0, 2);
+      document.documentElement.dataset.theme = `${
+        localStorage.getItem("theme") ??
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+      }-terminal`;
+    </script>
+    <link rel="stylesheet" href="./output.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <a
+      href="#content"
+      class="btn fixed top-2 left-2 z-60 -translate-y-24 btn-primary focus:translate-y-0"
+      ><span data-lang="en">Skip to content</span
+      ><span data-lang="es">Saltar al contenido</span></a
+    >
+    <header class="sticky top-0 z-50 border-b border-base-300 bg-base-100">
+      <div class="navbar mx-auto max-w-5xl flex-wrap gap-x-4 gap-y-2 px-4">
+        <a href="#home" class="mr-auto font-bold text-dim">David Román</a>
+        <nav
+          aria-label="Main"
+          data-es="Principal"
+          class="order-last w-full sm:order-none sm:w-auto"
+        >
+          <ul class="flex gap-2">
+            <li>
+              <a
+                href="#projects"
+                class="bg-base-300 px-2 py-1 font-bold text-dim hover:bg-accent hover:text-accent-content focus-visible:bg-accent focus-visible:text-accent-content"
+                ><span data-lang="en">Projects</span
+                ><span data-lang="es">Proyectos</span></a
+              >
+            </li>
+            <li>
+              <a
+                href="#stack"
+                class="bg-base-300 px-2 py-1 font-bold text-dim hover:bg-accent hover:text-accent-content focus-visible:bg-accent focus-visible:text-accent-content"
+                >Stack</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="bg-base-300 px-2 py-1 font-bold text-dim hover:bg-accent hover:text-accent-content focus-visible:bg-accent focus-visible:text-accent-content"
+                ><span data-lang="en">Contact</span
+                ><span data-lang="es">Contacto</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button
+          id="lang"
+          type="button"
+          class="bg-base-300 px-2 py-1 font-bold text-dim hover:bg-accent hover:text-accent-content focus-visible:bg-accent focus-visible:text-accent-content"
+        >
+          <span data-lang="en" lang="es">Español</span
+          ><span data-lang="es" lang="en">English</span>
+        </button>
+        <label class="flex items-center gap-2 bg-base-300 px-2 py-1 font-bold">
+          <span aria-hidden="true" class="sm:hidden">☾</span>
+          <span class="sr-only sm:not-sr-only"
+            ><span data-lang="en">Dark mode</span
+            ><span data-lang="es">Modo oscuro</span></span
+          >
+          <input
+            type="checkbox"
+            value="dark-terminal"
+            class="toggle theme-controller"
+          />
+        </label>
+      </div>
+    </header>
+    <main id="content" class="mx-auto max-w-5xl px-4">
+      <section id="home" class="hero py-12 md:py-24">
+        <div
+          class="hero-content flex-col items-start gap-8 p-0 md:flex-row md:items-center md:gap-12"
+        >
+          <img
+            src="img/avatar.webp"
+            alt="Avatar: a skull resting its chin on its bony hand"
+            data-es="Avatar: una calavera que apoya la barbilla en su mano de hueso"
+            width="192"
+            height="192"
+            class="size-40 rounded-full border-2 border-vio md:size-48"
+          />
+          <div>
+            <p aria-hidden="true" class="font-bold">
+              <span class="block"
+                ><span class="text-secondary">~</span>
+                <span class="font-normal">on</span>
+                <span class="text-info">main</span>
+                <span class="text-accent">[✓]</span></span
+              >
+              <span class="text-primary">❯</span> whoami
+            </p>
+            <h1 class="mt-2 text-4xl font-bold md:text-5xl">David Román López</h1>
+            <p class="mt-2 text-xl font-bold text-success">
+              <span data-lang="en">Web developer · Backend &amp; DevOps</span>
+              <span data-lang="es">Desarrollador web · Backend y DevOps</span>
+            </p>
+            <p class="mt-4 max-w-xl text-base-content/78">
+              <span data-lang="en"
+                >Web development student (DAW). I put my own projects into
+                production, from a TypeScript API on Kubernetes to desktop apps
+                and macOS tools.</span
+              >
+              <span data-lang="es"
+                >Estudiante de Desarrollo de Aplicaciones Web (DAW). Llevo mis
+                propios proyectos a producción, desde una API en TypeScript sobre
+                Kubernetes hasta apps de escritorio y herramientas para
+                macOS.</span
+              >
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#projects" class="btn btn-primary"
+                ><span data-lang="en">View projects</span
+                ><span data-lang="es">Ver proyectos</span></a
+              >
+              <button
+                id="open-terminal"
+                type="button"
+                class="btn btn-outline btn-info"
+              >
+                <span data-lang="en">Open the terminal</span
+                ><span data-lang="es">Abrir la terminal</span
+                ><kbd aria-hidden="true" class="kbd hidden kbd-xs md:inline-flex"
+                  >`</kbd
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="py-16">
+        <h2 class="mb-8 text-xl font-bold md:text-2xl">
+          <span aria-hidden="true" class="block"
+            ><span class="text-secondary">~/portfolio</span>
+            <span class="font-normal">on</span>
+            <span class="text-info">main</span>
+            <span class="text-accent">[✓]</span></span
+          >
+          <span aria-hidden="true"
+            ><span class="text-primary">❯</span> ls -l</span
+          >
+          <span class="text-mint"
+            ><span data-lang="en">projects</span
+            ><span data-lang="es">proyectos</span></span
+          ><span aria-hidden="true" class="text-mint">/</span>
+        </h2>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <article
+            class="grid grid-cols-1 gap-6 rounded-box border border-l-4 border-accent bg-card p-6 md:col-span-2 md:grid-cols-2"
+          >
+            <div class="flex flex-col items-start gap-3">
+              <p class="badge badge-outline badge-accent font-bold uppercase">
+                <span data-lang="en">Main project</span>
+                <span data-lang="es">Proyecto principal</span>
+              </p>
+              <h3 class="text-xl font-bold text-secondary">Lambda Complex</h3>
+              <p class="text-base-content/78">
+                <span data-lang="en"
+                  >Half-Life in the browser with a speedrun leaderboard: Xash3D
+                  compiled to WebAssembly, a C++ timer inside the game and a
+                  TypeScript API, deployed on k3s with GitHub Actions.</span
+                >
+                <span data-lang="es"
+                  >Half-Life en el navegador con ranking de speedruns: Xash3D
+                  compilado a WebAssembly, un cronómetro en C++ dentro del juego
+                  y una API en TypeScript, desplegado en k3s con GitHub
+                  Actions.</span
+                >
+              </p>
+              <ul
+                aria-label="Technologies"
+                data-es="Tecnologías"
+                class="flex flex-wrap gap-2"
+              >
+                <li class="badge badge-neutral font-bold">TypeScript</li>
+                <li class="badge badge-neutral font-bold">C++</li>
+                <li class="badge badge-neutral font-bold">WebAssembly</li>
+                <li class="badge badge-neutral font-bold">PostgreSQL</li>
+                <li class="badge badge-neutral font-bold">k3s</li>
+              </ul>
+              <div class="mt-2 flex flex-wrap gap-2">
+                <a
+                  href="https://lambda-physics2.duckdns.org/index.html"
+                  class="btn btn-sm btn-primary"
+                  ><span data-lang="en"
+                    >View demo<span class="sr-only"> of Lambda Complex</span></span
+                  ><span data-lang="es"
+                    >Ver demo<span class="sr-only"> de Lambda Complex</span></span
+                  ></a
+                >
+                <a
+                  href="https://github.com/davidrlopez/lambda-physics"
+                  class="btn btn-sm btn-outline btn-info"
+                  ><span data-lang="en"
+                    >Code on GitHub<span class="sr-only">
+                      for Lambda Complex</span
+                    ></span
+                  ><span data-lang="es"
+                    >Código en GitHub<span class="sr-only">
+                      de Lambda Complex</span
+                    ></span
+                  ></a
+                >
+              </div>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="mockup-browser border border-base-300 bg-base-200">
+                <div class="mockup-browser-toolbar" aria-hidden="true">
+                  <div class="input">lambda-physics2.duckdns.org</div>
+                </div>
+                <img
+                  src="img/lambda-web.webp"
+                  alt="Lambda Complex home page: an interactive portal to the laws of physics"
+                  data-es="Portada de Lambda Complex: un portal interactivo a las leyes de la física"
+                  width="1280"
+                  height="720"
+                  class="aspect-video w-full border-t border-base-300 object-cover"
+                />
+              </div>
+              <img
+                src="img/lambda-game.webp"
+                alt="One of the speedrun maps running in the browser, crowbar in hand"
+                data-es="Uno de los mapas de speedrun en el navegador, con la palanca en la mano"
+                width="1280"
+                height="720"
+                loading="lazy"
+                class="aspect-video w-full rounded-box object-cover"
+              />
+            </div>
+          </article>
+
+          <article
+            class="flex flex-col gap-3 rounded-box border border-l-4 border-cardbar bg-card p-6"
+          >
+            <div class="mockup-window border border-base-300 bg-base-200">
+              <img
+                src="img/oraclemanager.webp"
+                alt="OracleManager searching for a customer, with the results in a table"
+                data-es="OracleManager buscando un cliente, con los resultados en una tabla"
+                width="1280"
+                height="720"
+                loading="lazy"
+                class="aspect-video w-full border-t border-base-300 object-cover"
+              />
+            </div>
+            <h3 class="text-xl font-bold text-secondary">OracleManager</h3>
+            <p class="text-base-content/78">
+              <span data-lang="en"
+                >Desktop app for Windows, macOS and Linux to work with Oracle
+                databases. Built in three weeks with no prior C# and used by real
+                users.</span
+              >
+              <span data-lang="es"
+                >App de escritorio para Windows, macOS y Linux que trabaja con
+                bases de datos Oracle. Hecha en tres semanas, sin saber C# antes,
+                y en uso con usuarios reales.</span
+              >
+            </p>
+            <ul
+              aria-label="Technologies"
+              data-es="Tecnologías"
+              class="flex flex-wrap gap-2"
+            >
+              <li class="badge badge-neutral font-bold">C#</li>
+              <li class="badge badge-neutral font-bold">Avalonia</li>
+              <li class="badge badge-neutral font-bold">Oracle DB</li>
+            </ul>
+            <a
+              href="https://github.com/davidrlopez/SQLmanager"
+              class="btn mt-auto self-start btn-sm btn-outline btn-info"
+              ><span data-lang="en"
+                >Code on GitHub<span class="sr-only"> for OracleManager</span></span
+              ><span data-lang="es"
+                >Código en GitHub<span class="sr-only">
+                  de OracleManager</span
+                ></span
+              ></a
+            >
+          </article>
+
+          <article
+            class="flex flex-col gap-3 rounded-box border border-l-4 border-cardbar bg-card p-6"
+          >
+            <div class="mockup-window border border-base-300 bg-base-200">
+              <img
+                src="img/smb-automount.webp"
+                alt="smb-automount being installed with Homebrew in the terminal"
+                data-es="Instalación de smb-automount con Homebrew en la terminal"
+                width="1280"
+                height="720"
+                loading="lazy"
+                class="aspect-video w-full border-t border-base-300 object-cover"
+              />
+            </div>
+            <h3 class="text-xl font-bold text-secondary">smb-automount</h3>
+            <p class="text-base-content/78">
+              <span data-lang="en"
+                >Command-line tool that remounts SMB shares on macOS after sleep
+                or a network drop, with the passwords kept in the Keychain.</span
+              >
+              <span data-lang="es"
+                >Herramienta de línea de comandos que vuelve a montar las
+                carpetas SMB en macOS tras el reposo o un corte de red, con las
+                contraseñas en el Llavero.</span
+              >
+            </p>
+            <ul
+              aria-label="Technologies"
+              data-es="Tecnologías"
+              class="flex flex-wrap gap-2"
+            >
+              <li class="badge badge-neutral font-bold">Zsh</li>
+              <li class="badge badge-neutral font-bold">launchd</li>
+              <li class="badge badge-neutral font-bold">Homebrew</li>
+            </ul>
+            <a
+              href="https://github.com/davidrlopez/smb-automount"
+              class="btn mt-auto self-start btn-sm btn-outline btn-info"
+              ><span data-lang="en"
+                >Code on GitHub<span class="sr-only"> for smb-automount</span></span
+              ><span data-lang="es"
+                >Código en GitHub<span class="sr-only">
+                  de smb-automount</span
+                ></span
+              ></a
+            >
+          </article>
+        </div>
+        <a
+          href="https://github.com/davidrlopez?tab=repositories"
+          class="link mt-6 inline-block font-bold link-info"
+          ><span data-lang="en">More projects on GitHub</span
+          ><span data-lang="es">Más proyectos en GitHub</span></a
+        >
+      </section>
+
+      <section id="stack" class="py-16">
+        <h2 class="mb-8 text-xl font-bold md:text-2xl">
+          <span aria-hidden="true" class="block"
+            ><span class="text-secondary">~/portfolio</span>
+            <span class="font-normal">on</span>
+            <span class="text-info">main</span>
+            <span class="text-accent">[✓]</span></span
+          >
+          <span aria-hidden="true"><span class="text-primary">❯</span> ls</span>
+          <span class="text-mint">stack</span
+          ><span aria-hidden="true" class="text-mint">/</span>
+        </h2>
+        <div class="grid gap-8 md:grid-cols-3">
+          <div>
+            <h3 class="mb-3 text-dim lowercase">
+              <span aria-hidden="true"># </span>Frontend
+            </h3>
+            <ul class="flex flex-wrap gap-2">
+              <li class="badge badge-neutral font-bold">HTML</li>
+              <li class="badge badge-neutral font-bold">CSS</li>
+              <li class="badge badge-neutral font-bold">JavaScript</li>
+              <li class="badge badge-neutral font-bold">TypeScript</li>
+              <li class="badge border-base-300 bg-card text-dim">Tailwind CSS</li>
+              <li class="badge border-base-300 bg-card text-dim">DaisyUI</li>
+              <li class="badge border-base-300 bg-card text-dim">Bootstrap</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-3 text-dim lowercase">
+              <span aria-hidden="true"># </span>Backend
+            </h3>
+            <ul class="flex flex-wrap gap-2">
+              <li class="badge badge-neutral font-bold">Node.js</li>
+              <li class="badge badge-neutral font-bold">PHP</li>
+              <li class="badge badge-neutral font-bold">Java</li>
+              <li class="badge badge-neutral font-bold">Go</li>
+              <li class="badge badge-neutral font-bold">C#</li>
+              <li class="badge badge-neutral font-bold">PostgreSQL</li>
+              <li class="badge border-base-300 bg-card text-dim">Fastify</li>
+              <li class="badge border-base-300 bg-card text-dim">Prisma</li>
+              <li class="badge border-base-300 bg-card text-dim">Oracle DB</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-3 text-dim lowercase">
+              <span aria-hidden="true"># </span
+              ><span data-lang="en">Tools</span
+              ><span data-lang="es">Herramientas</span>
+            </h3>
+            <ul class="flex flex-wrap gap-2">
+              <li class="badge badge-neutral font-bold">Git</li>
+              <li class="badge badge-neutral font-bold">Linux</li>
+              <li class="badge badge-neutral font-bold">Docker</li>
+              <li class="badge badge-neutral font-bold">k3s</li>
+              <li class="badge badge-neutral font-bold">GitHub Actions</li>
+              <li class="badge border-base-300 bg-card text-dim">Bash</li>
+              <li class="badge border-base-300 bg-card text-dim">Neovim</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-16">
+        <h2 class="mb-8 text-xl font-bold md:text-2xl">
+          <span aria-hidden="true" class="block"
+            ><span class="text-secondary">~/portfolio</span>
+            <span class="font-normal">on</span>
+            <span class="text-info">main</span>
+            <span class="text-accent">[✓]</span></span
+          >
+          <span aria-hidden="true"
+            ><span class="text-primary">❯</span> cat</span
+          >
+          <span class="text-mint"
+            ><span data-lang="en">contact</span
+            ><span data-lang="es">contacto</span></span
+          ><span aria-hidden="true" class="text-mint">.txt</span>
+        </h2>
+        <p class="mb-6 max-w-xl text-base-content/78">
+          <span data-lang="en"
+            >I'm based in Murcia, Spain. Spanish is my native language and my
+            English is C1: I worked in Texas in 2024.</span
+          >
+          <span data-lang="es"
+            >Vivo en Murcia, España. Español nativo e inglés C1: trabajé en Texas
+            en 2024.</span
+          >
+        </p>
+        <ul class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <li>
+            <a
+              href="mailto:screen.mp3@gmail.com"
+              class="flex h-full flex-col gap-1 rounded-box border border-l-4 border-cardbar bg-card p-4 hover:border-accent focus-visible:border-accent"
+              ><span class="font-bold text-info"
+                ><span data-lang="en">Email</span
+                ><span data-lang="es">Correo</span></span
+              ><span class="break-all text-dim">screen.mp3@gmail.com</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/davidrlopez"
+              class="flex h-full flex-col gap-1 rounded-box border border-l-4 border-cardbar bg-card p-4 hover:border-accent focus-visible:border-accent"
+              ><span class="font-bold text-info">LinkedIn</span
+              ><span class="text-dim">in/davidrlopez</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/davidrlopez"
+              class="flex h-full flex-col gap-1 rounded-box border border-l-4 border-cardbar bg-card p-4 hover:border-accent focus-visible:border-accent"
+              ><span class="font-bold text-info">GitHub</span
+              ><span class="text-dim">davidrlopez</span></a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="border-t border-base-300 bg-base-200">
+      <p class="mx-auto max-w-5xl px-4 py-8 text-center text-sm text-dim">
+        © 2026 David Román López ·
+        <a
+          href="https://github.com/davidrlopez/davidrlopez.github.io"
+          class="link"
+          ><span data-lang="en">Source code</span
+          ><span data-lang="es">Código fuente</span></a
+        >
+      </p>
+    </footer>
+
+    <dialog id="terminal" class="modal" aria-labelledby="terminal-title">
+      <div
+        class="modal-box max-w-3xl border border-base-300 bg-card p-0 font-mono text-sm"
+      >
+        <div
+          class="flex items-center justify-between border-b border-base-300 px-4 py-2"
+        >
+          <h2 id="terminal-title" class="font-bold text-dim">
+            davidrlopez@portfolio:~
+          </h2>
+          <form method="dialog">
+            <button class="btn btn-ghost btn-xs">
+              <span data-lang="en">Close</span
+              ><span data-lang="es">Cerrar</span
+              ><span class="sr-only"> terminal</span>
+            </button>
+          </form>
+        </div>
+        <div
+          id="terminal-log"
+          role="log"
+          class="h-80 overflow-y-auto px-4 py-3 whitespace-pre-wrap"
+        ></div>
+        <div
+          role="group"
+          aria-label="Commands"
+          data-es="Comandos"
+          class="flex flex-wrap gap-2 border-t border-base-300 px-4 py-2"
+        >
+          <button type="button" data-command="help" class="btn btn-xs">
+            help
+          </button>
+          <button type="button" data-command="whoami" class="btn btn-xs">
+            whoami
+          </button>
+          <button type="button" data-command="projects" class="btn btn-xs">
+            projects
+          </button>
+          <button type="button" data-command="stack" class="btn btn-xs">
+            stack
+          </button>
+          <button type="button" data-command="contact" class="btn btn-xs">
+            contact
+          </button>
+        </div>
+        <form
+          id="terminal-form"
+          class="flex items-center gap-2 border-t border-base-300 px-4 py-3 focus-within:bg-base-300"
+        >
+          <label for="terminal-input" class="font-bold text-primary"
+            ><span aria-hidden="true">❯</span
+            ><span class="sr-only"
+              ><span data-lang="en">Command</span
+              ><span data-lang="es">Comando</span></span
+            ></label
+          >
+          <input
+            id="terminal-input"
+            type="text"
+            enterkeyhint="send"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            class="w-full bg-transparent text-base outline-none sm:text-sm"
+          />
+        </form>
+      </div>
+      <form method="dialog" class="modal-backdrop">
+        <button tabindex="-1">Close</button>
+      </form>
+    </dialog>
+  </body>
+</html>

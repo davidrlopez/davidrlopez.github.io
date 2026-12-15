@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light-terminal";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: #faf9f5;
+  --color-base-200: #e8e6dc;
+  --color-base-300: #dedbcf;
+  --color-base-content: #141413;
+  --color-primary: #4558e6;
+  --color-primary-content: #ffffff;
+  --color-secondary: #006666;
+  --color-secondary-content: #ffffff;
+  --color-accent: #7053ff;
+  --color-accent-content: #ffffff;
+  --color-neutral: #c7d9c6;
+  --color-neutral-content: #256830;
+  --color-info: #8700ff;
+  --color-info-content: #ffffff;
+  --color-success: #2c7a39;
+  --color-success-content: #ffffff;
+  --color-warning: oklch(82% 0.189 84.429);
+  --color-warning-content: oklch(41% 0.112 45.904);
+  --color-error: #b3261e;
+  --color-error-content: oklch(27% 0.105 12.094);
+  --radius-selector: 0.5rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "dark-terminal";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-base-100: #0d1117;
+  --color-base-200: #18202e;
+  --color-base-300: #273043;
+  --color-base-content: #c7ecee;
+  --color-primary: #48dbfb;
+  --color-primary-content: #0d1117;
+  --color-secondary: #2bcbba;
+  --color-secondary-content: #0d1117;
+  --color-accent: #a8f03e;
+  --color-accent-content: #0d1117;
+  --color-neutral: #273043;
+  --color-neutral-content: #86e1cb;
+  --color-info: #8c7ae6;
+  --color-info-content: #0d1117;
+  --color-success: #7bed9f;
+  --color-success-content: #0d1117;
+  --color-warning: oklch(82% 0.189 84.429);
+  --color-warning-content: oklch(41% 0.112 45.904);
+  --color-error: #ff7b72;
+  --color-error-content: #0d1117;
+  --color-mint: #86e1cb;
+  --color-dim: #9caabd;
+  --color-card: #18202e;
+  --color-cardbar: #595093;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+@theme {
+  --color-mint: #3d3d3c;
+  --color-dim: #605e58;
+  --color-vio: #7053ff;
+  --color-card: #ffffff;
+  --color-cardbar: #c9c5b8;
+}
+
+html[lang="en"] [data-lang="es"],
+html[lang="es"] [data-lang="en"] {
+  display: none;
+}
