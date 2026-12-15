@@ -41,9 +41,10 @@ const usage = [
   "ls",
   "projects",
   "project <n>",
+  "experience",
   "stack",
   "contact",
-  "github | linkedin | email",
+  "github | linkedin | email | cv",
   "theme light | dark",
   "lang en | es",
   "clear",
@@ -57,9 +58,10 @@ const say = {
       "what is here",
       "list my projects",
       "details and links of one project",
+      "where I have worked",
       "what I work with",
       "where to find me",
-      "open it",
+      "open it (cv: my CV in PDF)",
       "switch the theme",
       "switch the language",
       "clean the screen",
@@ -80,9 +82,10 @@ const say = {
       "qué hay aquí",
       "lista mis proyectos",
       "detalles y enlaces de un proyecto",
+      "dónde he trabajado",
       "con qué trabajo",
       "dónde encontrarme",
-      "lo abre",
+      "lo abre (cv: mi CV en PDF)",
       "cambia el tema",
       "cambia el idioma",
       "limpia la pantalla",
@@ -109,6 +112,11 @@ const projects = () =>
     tech: [...card.querySelectorAll("ul li")].map(text),
     links: [...card.querySelectorAll("a.btn")].map((a) => a.href),
   }));
+const experience = () =>
+  [...document.querySelectorAll("#experience li")].map((li) => [
+    text(li.querySelector("h3")),
+    text(li.querySelector("p")),
+  ]);
 const stack = () =>
   [...document.querySelectorAll("#stack h3")].map((h) => [
     text(h).replace("# ", ""),
@@ -160,7 +168,7 @@ const commands = {
   help() {
     const wide = log.clientWidth > 480;
     usage.forEach((name, i) =>
-      print(span("text-secondary", wide ? name.padEnd(28) : `${name}\n  `), t().help[i]),
+      print(span("text-secondary", wide ? name.padEnd(32) : `${name}\n  `), t().help[i]),
     );
   },
   whoami() {
@@ -190,6 +198,11 @@ const commands = {
     print(span("text-dim", p.tech.join(" · ")));
     p.links.forEach((href) => print("↗ ", link(href)));
   },
+  experience() {
+    experience().forEach(([title, about]) =>
+      print(span("font-bold text-secondary", title), "\n", about),
+    );
+  },
   stack() {
     stack().forEach(([group, items]) =>
       print(span("text-dim", `# ${group}`), "\n", items.join("  ")),
@@ -201,6 +214,7 @@ const commands = {
   github: () => go("github.com"),
   linkedin: () => go("linkedin.com"),
   email: () => go("mailto:"),
+  cv: () => go(".pdf"),
   theme(mode) {
     if (mode !== "light" && mode !== "dark") return print(t().theme);
     theme.checked = mode === "dark";
@@ -219,6 +233,8 @@ const aliases = {
   "ls -l proyectos/": "projects",
   "ls projects": "projects",
   "ls proyectos": "projects",
+  "git log experience": "experience",
+  "git log experiencia": "experience",
   "ls stack/": "stack",
   "ls stack": "stack",
   "cat contact.txt": "contact",

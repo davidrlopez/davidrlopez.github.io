@@ -48,9 +48,9 @@
         <nav
           aria-label="Main"
           data-es="Principal"
-          class="order-last w-full sm:order-none sm:w-auto"
+          class="order-last w-full lg:order-none lg:w-auto"
         >
-          <ul class="flex gap-2">
+          <ul class="flex flex-wrap gap-2">
             <li>
               <a
                 href="#projects"
@@ -60,6 +60,14 @@
               >
             </li>
             <li>
+              <a
+                href="#experience"
+                class="bg-base-300 px-2 py-1 font-bold text-dim hover:bg-accent hover:text-accent-content focus-visible:bg-accent focus-visible:text-accent-content"
+                ><span data-lang="en">Experience</span
+                ><span data-lang="es">Experiencia</span></a
+              >
+            </li>
+            <li class="hidden sm:block">
               <a
                 href="#stack"
                 class="bg-base-300 px-2 py-1 font-bold text-dim hover:bg-accent hover:text-accent-content focus-visible:bg-accent focus-visible:text-accent-content"
@@ -99,29 +107,29 @@
       </div>
     </header>
     <main id="content" class="mx-auto max-w-5xl px-4">
-      <section id="home" class="hero py-12 md:py-24">
+      <section id="home" class="py-10 md:py-16">
+        <p aria-hidden="true" class="mb-8 text-xl font-bold md:text-2xl">
+          <span class="block"
+            ><span class="text-secondary">~</span>
+            <span class="font-normal">on</span>
+            <span class="text-info">main</span>
+            <span class="text-accent">[✓]</span></span
+          >
+          <span class="text-primary">❯</span> whoami
+        </p>
         <div
-          class="hero-content flex-col items-start gap-8 p-0 md:flex-row md:items-center md:gap-12"
+          class="flex flex-col items-start gap-6 md:flex-row md:items-center md:gap-10"
         >
           <img
             src="img/avatar.webp"
             alt="Avatar: a skull resting its chin on its bony hand"
             data-es="Avatar: una calavera que apoya la barbilla en su mano de hueso"
-            width="192"
-            height="192"
-            class="size-40 rounded-full border-2 border-vio md:size-48"
+            width="160"
+            height="160"
+            class="size-32 shrink-0 rounded-full border-2 border-vio md:size-40"
           />
           <div>
-            <p aria-hidden="true" class="font-bold">
-              <span class="block"
-                ><span class="text-secondary">~</span>
-                <span class="font-normal">on</span>
-                <span class="text-info">main</span>
-                <span class="text-accent">[✓]</span></span
-              >
-              <span class="text-primary">❯</span> whoami
-            </p>
-            <h1 class="mt-2 text-4xl font-bold md:text-5xl">David Román López</h1>
+            <h1 class="text-4xl font-bold md:text-5xl">David Román López</h1>
             <p class="mt-2 text-xl font-bold text-success">
               <span data-lang="en">Web developer · Backend &amp; DevOps</span>
               <span data-lang="es">Desarrollador web · Backend y DevOps</span>
@@ -140,9 +148,12 @@
               >
             </p>
             <div class="mt-6 flex flex-wrap gap-3">
-              <a href="#projects" class="btn btn-primary"
-                ><span data-lang="en">View projects</span
-                ><span data-lang="es">Ver proyectos</span></a
+              <a
+                href="cv/David_Roman_Lopez_CV.pdf"
+                type="application/pdf"
+                class="btn btn-primary"
+                ><span data-lang="en">View CV (PDF, Spanish)</span
+                ><span data-lang="es">Ver CV (PDF)</span></a
               >
               <button
                 id="open-terminal"
@@ -188,15 +199,18 @@
               <h3 class="text-xl font-bold text-secondary">Lambda Complex</h3>
               <p class="text-base-content/78">
                 <span data-lang="en"
-                  >Half-Life in the browser with a speedrun leaderboard: Xash3D
-                  compiled to WebAssembly, a C++ timer inside the game and a
-                  TypeScript API, deployed on k3s with GitHub Actions.</span
+                  >Interactive physics portal: demos of the laws of Archimedes,
+                  Pascal and Newton and a speedrun game with an online
+                  leaderboard. Half-Life's Xash3D engine compiled to
+                  WebAssembly, a C++ timer inside the game and a TypeScript API,
+                  deployed on k3s with GitHub Actions.</span
                 >
                 <span data-lang="es"
-                  >Half-Life en el navegador con ranking de speedruns: Xash3D
-                  compilado a WebAssembly, un cronómetro en C++ dentro del juego
-                  y una API en TypeScript, desplegado en k3s con GitHub
-                  Actions.</span
+                  >Portal interactivo de física: demos de los principios de
+                  Arquímedes, Pascal y Newton y un juego de speedrun con ranking
+                  online. El motor Xash3D de Half-Life compilado a WebAssembly,
+                  un cronómetro en C++ dentro del juego y una API en TypeScript,
+                  desplegado en k3s con GitHub Actions.</span
                 >
               </p>
               <ul
@@ -366,6 +380,114 @@
         >
       </section>
 
+      <section id="experience" class="py-16">
+        <h2 class="mb-8 text-xl font-bold md:text-2xl">
+          <span aria-hidden="true" class="block"
+            ><span class="text-secondary">~/portfolio</span>
+            <span class="font-normal">on</span>
+            <span class="text-info">main</span>
+            <span class="text-accent">[✓]</span></span
+          >
+          <span aria-hidden="true"
+            ><span class="text-primary">❯</span> git log</span
+          >
+          <span class="text-mint"
+            ><span data-lang="en">experience</span
+            ><span data-lang="es">experiencia</span></span
+          >
+        </h2>
+        <ol class="ml-1.5 grid max-w-3xl gap-8 border-l-2 border-base-300 pl-6">
+          <li
+            class="relative before:absolute before:top-1.5 before:-left-[1.95rem] before:size-3 before:rounded-full before:border-2 before:border-info before:bg-base-100"
+          >
+            <h3 class="font-bold">
+              <time class="text-info">2026</time> Apple
+              <span class="font-normal text-dim">· Retail</span>
+            </h3>
+            <p class="mt-1 text-base-content/78">
+              <span data-lang="en"
+                >Advising customers on the Apple ecosystem, with in-depth macOS
+                knowledge.</span
+              >
+              <span data-lang="es"
+                >Asesoramiento sobre el ecosistema Apple con dominio de
+                macOS.</span
+              >
+            </p>
+          </li>
+          <li
+            class="relative before:absolute before:top-1.5 before:-left-[1.95rem] before:size-3 before:rounded-full before:border-2 before:border-accent before:bg-accent"
+          >
+            <h3 class="font-bold text-secondary">
+              <time class="text-info">2025</time>
+              <span data-lang="en">Developer intern</span
+              ><span data-lang="es">Desarrollador en prácticas</span>
+              <span class="font-normal text-dim"
+                >· <span data-lang="en">SME</span
+                ><span data-lang="es">PYME</span></span
+              >
+            </h3>
+            <p class="mt-1 text-base-content/78">
+              <span data-lang="en"
+                >Oracle database design and cross-platform apps for macOS,
+                Windows and Linux. A company network with WireGuard, an old iMac
+                turned into a remote server and automated processes and
+                reports.</span
+              >
+              <span data-lang="es"
+                >Diseño de bases de datos Oracle y desarrollo de aplicaciones
+                multiplataforma para macOS, Windows y Linux. Redes corporativas
+                con WireGuard, un iMac antiguo convertido en servidor remoto y
+                automatización de procesos e informes.</span
+              >
+            </p>
+          </li>
+          <li
+            class="relative before:absolute before:top-1.5 before:-left-[1.95rem] before:size-3 before:rounded-full before:border-2 before:border-info before:bg-base-100"
+          >
+            <h3 class="font-bold">
+              <time class="text-info">2024</time>
+              <span data-lang="en">Camp instructor</span
+              ><span data-lang="es">Instructor</span>
+              <span class="font-normal text-dim"
+                >· Camp OTX, Texas, <span data-lang="en">USA</span
+                ><span data-lang="es">EE. UU.</span></span
+              >
+            </h3>
+            <p class="mt-1 text-base-content/78">
+              <span data-lang="en"
+                >A job in English, in charge of the camp's safety and of a team
+                of two.</span
+              >
+              <span data-lang="es"
+                >Trabajo en inglés, responsable de la seguridad del campamento y
+                de un equipo de dos personas.</span
+              >
+            </p>
+          </li>
+          <li
+            class="relative before:absolute before:top-1.5 before:-left-[1.95rem] before:size-3 before:rounded-full before:border-2 before:border-info before:bg-base-100"
+          >
+            <h3 class="font-bold">
+              <time class="text-info">2022</time>
+              <span data-lang="en">Customer service</span
+              ><span data-lang="es">Atención al cliente</span>
+              <span class="font-normal text-dim">· Comunicaciones ISGF</span>
+            </h3>
+            <p class="mt-1 text-base-content/78">
+              <span data-lang="en"
+                >Tech support, complaints and sales: the most productive in my
+                group.</span
+              >
+              <span data-lang="es"
+                >Soporte técnico, reclamaciones y venta: el más productivo de mi
+                grupo.</span
+              >
+            </p>
+          </li>
+        </ol>
+      </section>
+
       <section id="stack" class="py-16">
         <h2 class="mb-8 text-xl font-bold md:text-2xl">
           <span aria-hidden="true" class="block"
@@ -379,20 +501,6 @@
           ><span aria-hidden="true" class="text-mint">/</span>
         </h2>
         <div class="grid gap-8 md:grid-cols-3">
-          <div>
-            <h3 class="mb-3 text-dim lowercase">
-              <span aria-hidden="true"># </span>Frontend
-            </h3>
-            <ul class="flex flex-wrap gap-2">
-              <li class="badge badge-neutral font-bold">HTML</li>
-              <li class="badge badge-neutral font-bold">CSS</li>
-              <li class="badge badge-neutral font-bold">JavaScript</li>
-              <li class="badge badge-neutral font-bold">TypeScript</li>
-              <li class="badge border-base-300 bg-card text-dim">Tailwind CSS</li>
-              <li class="badge border-base-300 bg-card text-dim">DaisyUI</li>
-              <li class="badge border-base-300 bg-card text-dim">Bootstrap</li>
-            </ul>
-          </div>
           <div>
             <h3 class="mb-3 text-dim lowercase">
               <span aria-hidden="true"># </span>Backend
@@ -412,8 +520,8 @@
           <div>
             <h3 class="mb-3 text-dim lowercase">
               <span aria-hidden="true"># </span
-              ><span data-lang="en">Tools</span
-              ><span data-lang="es">Herramientas</span>
+              ><span data-lang="en">DevOps &amp; tools</span
+              ><span data-lang="es">DevOps y herramientas</span>
             </h3>
             <ul class="flex flex-wrap gap-2">
               <li class="badge badge-neutral font-bold">Git</li>
@@ -423,6 +531,20 @@
               <li class="badge badge-neutral font-bold">GitHub Actions</li>
               <li class="badge border-base-300 bg-card text-dim">Bash</li>
               <li class="badge border-base-300 bg-card text-dim">Neovim</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-3 text-dim lowercase">
+              <span aria-hidden="true"># </span>Frontend
+            </h3>
+            <ul class="flex flex-wrap gap-2">
+              <li class="badge badge-neutral font-bold">HTML</li>
+              <li class="badge badge-neutral font-bold">CSS</li>
+              <li class="badge badge-neutral font-bold">JavaScript</li>
+              <li class="badge badge-neutral font-bold">TypeScript</li>
+              <li class="badge border-base-300 bg-card text-dim">Tailwind CSS</li>
+              <li class="badge border-base-300 bg-card text-dim">DaisyUI</li>
+              <li class="badge border-base-300 bg-card text-dim">Bootstrap</li>
             </ul>
           </div>
         </div>
@@ -454,7 +576,7 @@
             en 2024.</span
           >
         </p>
-        <ul class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <li>
             <a
               href="mailto:screen.mp3@gmail.com"
@@ -479,6 +601,18 @@
               class="flex h-full flex-col gap-1 rounded-box border border-l-4 border-cardbar bg-card p-4 hover:border-accent focus-visible:border-accent"
               ><span class="font-bold text-info">GitHub</span
               ><span class="text-dim">davidrlopez</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="cv/David_Roman_Lopez_CV.pdf"
+              type="application/pdf"
+              class="flex h-full flex-col gap-1 rounded-box border border-l-4 border-cardbar bg-card p-4 hover:border-accent focus-visible:border-accent"
+              ><span class="font-bold text-info">CV</span
+              ><span class="text-dim"
+                ><span data-lang="en">PDF, in Spanish</span
+                ><span data-lang="es">PDF, en español</span></span
+              ></a
             >
           </li>
         </ul>
@@ -534,6 +668,9 @@
           </button>
           <button type="button" data-command="projects" class="btn btn-xs">
             projects
+          </button>
+          <button type="button" data-command="experience" class="btn btn-xs">
+            experience
           </button>
           <button type="button" data-command="stack" class="btn btn-xs">
             stack
