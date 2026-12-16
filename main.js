@@ -7,6 +7,9 @@ theme.addEventListener("change", () => {
   root.dataset.theme = `${mode}-terminal`;
   localStorage.setItem("theme", mode);
 });
+theme.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") theme.click();
+});
 
 const titles = {
   en: "David Román López · Web Developer, Backend & DevOps",

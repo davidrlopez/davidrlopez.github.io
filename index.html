@@ -100,6 +100,7 @@
           >
           <input
             type="checkbox"
+            role="switch"
             value="dark-terminal"
             class="toggle theme-controller"
           />
@@ -263,15 +264,28 @@
                   class="aspect-video w-full border-t border-base-300 object-cover"
                 />
               </div>
-              <img
-                src="img/lambda-game.webp"
-                alt="One of the speedrun maps running in the browser, crowbar in hand"
-                data-es="Uno de los mapas de speedrun en el navegador, con la palanca en la mano"
-                width="1280"
-                height="720"
-                loading="lazy"
+              <video
+                controls
+                preload="metadata"
+                poster="img/lambda-arquimedes.webp"
+                aria-describedby="video-desc"
+                width="1440"
+                height="1080"
                 class="aspect-video w-full rounded-box object-cover"
-              />
+              >
+                <source src="video/arquimedes.mp4" type="video/mp4" />
+              </video>
+              <p id="video-desc" class="text-sm text-dim">
+                <span data-lang="en"
+                  >Silent 10-second clip from the Archimedes map: a wooden crate
+                  floats in a pool, sinks under the water and comes back up.</span
+                >
+                <span data-lang="es"
+                  >Vídeo sin sonido de 10 segundos del mapa de Arquímedes: una
+                  caja de madera flota en una piscina, se hunde y vuelve a
+                  salir.</span
+                >
+              </p>
             </div>
           </article>
 
